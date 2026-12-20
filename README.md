@@ -32,10 +32,10 @@ pytest
 
 | Méthode | Route | Rôle |
 |---|---|---|
-| GET | `/api/tasks?status=done` | Lister (et filtrer) |
-| POST | `/api/tasks` | Créer |
-| PUT | `/api/tasks/<id>` | Modifier |
-| DELETE | `/api/tasks/<id>` | Supprimer |
+| GET | `/api/tasks?status=done` | Lister et filtrer les tâches |
+| POST | `/api/tasks` | Créer une tâche |
+| PUT | `/api/tasks/<id>` | Modifier une tâche |
+| DELETE | `/api/tasks/<id>` | Supprimer une tâche |
 | GET | `/api/stats` | Statistiques par statut |
 
 ## Contribuer
