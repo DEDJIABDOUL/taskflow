@@ -23,6 +23,8 @@ def list_tasks():
     query, params = "SELECT * FROM task", []
     status = request.args.get("status")
     if status:
+        if status not in STATUSES:
+            return jsonify({"errors": [f"status inconnu : {status}"]}), 400
         query += " WHERE status = ?"
         params.append(status)
     order = " ORDER BY id"
