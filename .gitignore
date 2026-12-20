@@ -1,0 +1,30 @@
+# Environnements virtuels
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Base de données locale
+*.sqlite3
+instance/
+
+# Outils
+.pytest_cache/
+.ruff_cache/
+reports/
+.coverage
+
+# Secrets et configuration locale
+.env
+*.pem
+
+# Éditeurs et systèmes
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
