@@ -28,10 +28,7 @@ def list_tasks():
     order = " ORDER BY id"
     # tri par priorité
     if request.args.get("sort") == "priority":
-        order = (
-            " ORDER BY CASE priority WHEN 'high' THEN 0"
-            " WHEN 'medium' THEN 1 ELSE 2 END, id"
-        )
+        order = " ORDER BY CASE priority WHEN 'high' THEN 0 WHEN 'medium' THEN 1 ELSE 2 END, id"
     rows = get_db().execute(query + order, params).fetchall()
     return jsonify([_row_to_dict(r) for r in rows])
 
