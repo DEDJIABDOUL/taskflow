@@ -25,7 +25,11 @@ def list_tasks():
     if status:
         query += " WHERE status = ?"
         params.append(status)
-    rows = get_db().execute(query + " ORDER BY id", params).fetchall()
+    order = " ORDER BY id"
+    # tri par priorité
+    if request.args.get("sort") == "priority":
+        order = " ORDER BY priority, id"
+    rows = get_db().execute(query + order, params).fetchall()
     return jsonify([_row_to_dict(r) for r in rows])
 
 
