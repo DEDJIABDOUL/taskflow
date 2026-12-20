@@ -1,0 +1,14 @@
+name: Proposer une fonctionnalité
+description: Une idée d'amélioration pour TaskFlow
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problème à résoudre
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Solution proposée
