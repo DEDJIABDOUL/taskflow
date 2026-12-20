@@ -44,3 +44,4 @@ Voir [CONTRIBUTING.md](CONTRIBUTING.md).
 ## Licence
 
 MIT, voir [LICENSE](LICENSE).
+debug
