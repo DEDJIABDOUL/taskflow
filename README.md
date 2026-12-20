@@ -37,6 +37,7 @@ pytest
 | PUT | `/api/tasks/<id>` | Modifier une tâche |
 | DELETE | `/api/tasks/<id>` | Supprimer une tâche |
 | GET | `/api/stats` | Statistiques par statut |
+| GET | `/api/tasks?sort=priority` | Trier par priorité |
 
 ## Contribuer
 
