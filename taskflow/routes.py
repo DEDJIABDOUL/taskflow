@@ -3,7 +3,7 @@
 from flask import Blueprint, abort, jsonify, render_template, request
 
 from .db import get_db
-from .models import validate_task
+from .models import STATUSES, validate_task
 
 bp = Blueprint("tasks", __name__)
 
@@ -71,3 +71,11 @@ def delete_task(task_id: int):
     if cur.rowcount == 0:
         abort(404)
     return "", 204
+
+
+@bp.get("/api/stats")
+def stats():
+    rows = get_db().execute("SELECT status, COUNT(*) AS n FROM task GROUP BY status").fetchall()
+    counts = dict.fromkeys(STATUSES, 0)
+    counts.update({r["status"]: r["n"] for r in rows})
+    return jsonify({"total": sum(counts.values()), "by_status": counts})

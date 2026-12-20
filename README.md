@@ -36,6 +36,7 @@ pytest
 | POST | `/api/tasks` | Créer |
 | PUT | `/api/tasks/<id>` | Modifier |
 | DELETE | `/api/tasks/<id>` | Supprimer |
+| GET | `/api/stats` | Statistiques par statut |
 
 ## Contribuer
 
